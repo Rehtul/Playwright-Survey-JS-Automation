@@ -1,5 +1,7 @@
 node_modules/
-auth.json
-error.png
 .env
-
+auth.json
+data.json
+form.json
+error.png
+data.overrides.json

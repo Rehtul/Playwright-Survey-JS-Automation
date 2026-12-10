@@ -1,0 +1,19 @@
+{
+  "pages": [
+    { "name": "page4", "elements": [
+      { "type": "text", "name": "id_number", "title": "ID" },
+      { "type": "comment", "name": "question12" }
+    ] },
+    { "name": "page5", "elements": [
+      { "type": "text", "name": "question1", "inputType": "number", "min": "1" },
+      { "type": "text", "name": "question2", "inputType": "number", "min": "1" },
+      { "type": "expression", "name": "question4", "visible": false, "expression": "{question3} > {question2}" },
+      { "type": "panel", "name": "panel1", "visible": false, "visibleIf": "{question4} = true", "elements": [
+        { "type": "html", "name": "question5", "html": "<strong>Notice:</strong> Paid-up share capital cannot exceed the nominal share capital." }
+      ] },
+      { "type": "genericquestion", "name": "question6", "visible": false, "visibleIf": "{question3} > {question2}", "isRequired": true },
+      { "type": "text", "name": "question3", "inputType": "number", "min": "1" }
+    ] },
+    { "name": "page1", "elements": [ { "type": "rating", "name": "question7" } ] }
+  ]
+}

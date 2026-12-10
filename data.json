@@ -1,8 +1,8 @@
 {
-  "id_number": "12345678",
-  "question12": "Automated test comment",
-  "question1": 10,
-  "question2": 1000,
-  "question3": 500,
-  "question7": 4
+  "id_number": "Test value",
+  "question12": "Test value",
+  "question1": 1,
+  "question2": 1,
+  "question3": 1,
+  "question7": 1
 }

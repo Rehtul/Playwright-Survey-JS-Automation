@@ -62,6 +62,7 @@ async function fill(page, el, q) {
   const label = v => q.locator('label').filter({ hasText: exact(v) }).first();
 
   switch (el.type) {
+    case 'bsdatepicker':
     case 'text':
     case 'comment': {
       const fallback = el.inputType === 'number' ? el.min ?? 1

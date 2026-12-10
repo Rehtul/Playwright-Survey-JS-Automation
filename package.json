@@ -2,6 +2,15 @@
   "name": "form-automation",
   "private": true,
   "type": "module",
-  "scripts": { "start": "node run.js" },
-  "dependencies": { "playwright": "^1.50.0" }
+  "scripts": {
+    "start": "node run.js",
+    "generate": "node generate-data.js"
+  },
+  "dependencies": {
+    "playwright": "^1.50.0",
+    "randexp": "^0.5.3"
+  },
+  "engines": {
+    "node": ">=20.12"
+  }
 }

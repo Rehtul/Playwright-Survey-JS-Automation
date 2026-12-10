@@ -22,12 +22,11 @@ export default {
     chooseOtp: p => p.getByRole('button', { name: 'Login with OTP' })
                     .or(p.getByRole('link', { name: 'Login with OTP' })),
     email:    p => p.getByPlaceholder('Enter', { exact: true }),
-    sendOtp:  p => p.getByRole('button', { name: 'Get OTP' }),
+    sendOtp:  p => p.getByRole('button', { name: 'Get OTP' }) .or(p.getByRole('link', { name: 'Get OTP' })),
     otp:      p => p.getByRole('textbox').first(),
-    verify:   p => p.getByRole('button', { name: /verify|submit|confirm/i }),
+    verify:   p => p.getByRole('button', { name: /verify|submit|confirm/i }).or(p.getByRole('link', { name: 'Sign In' })),
     loggedIn: p => p.locator('.user-display'), // name badge in the header
   },
   // Only used when applyUrl is empty
   newApplication: p => p.getByRole('button', { name: /new application|apply/i }),
 };
-
